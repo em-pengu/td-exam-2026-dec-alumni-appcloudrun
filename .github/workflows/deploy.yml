@@ -6,7 +6,7 @@ on:
       - main
 
 env:
-  PROJECT_ID: [placeholder]
+  PROJECT_ID: imat-td-2026-202309778
   IMAGE_NAME: [placeholder]
 
 jobs:
@@ -38,9 +38,9 @@ jobs:
       run: |
         gcloud run deploy [placeholder] \
             --image=[placeholder] \
-            --region=[placeholder] \
+            --region=us-central1 \
             --platform=[placeholder] \
             --allow-unauthenticated \
-            --port=[placeholder] \
-            --set-env-vars [placeholder] \
+            --port=8080 \
+            --set-env-vars : VERSION=2.0-francisco \
             --memory 256Mi
